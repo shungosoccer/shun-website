@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>課題管理</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>課題管理</h2>
+    <p>ユーザー: <span id="currentUser"></span></p>
+
+    <h3>課題追加</h3>
+    <form id="taskForm">
+        <label>講義名: <input type="text" id="course" required></label><br>
+        <label>課題名: <input type="text" id="title" required></label><br>
+        <label>期限: <input type="datetime-local" id="deadline" required></label><br>
+        <button type="submit">追加</button>
+    </form>
+
+    <h3>課題一覧</h3>
+    <table id="taskTable">
+        <thead>
+            <tr>
+                <th>講義名</th>
+                <th>課題名</th>
+                <th>期限</th>
+                <th>状態</th>
+                <th>完了チェック</th>
+                <th>操作</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <button id="logoutBtn">ログアウト</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
